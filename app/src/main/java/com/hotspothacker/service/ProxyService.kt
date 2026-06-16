@@ -48,6 +48,8 @@ class ProxyService : Service() {
     }
     
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        intent?.getStringExtra(EXTRA_BIND_ADDRESS)?.takeIf { it.isNotBlank() }?.let { setBindAddress(it) }
+        intent?.getIntExtra(EXTRA_PORT, -1)?.takeIf { it > 0 }?.let { setPort(it) }
         when (intent?.action) {
             ACTION_START -> startProxy()
             ACTION_STOP -> stopProxy()
@@ -187,5 +189,7 @@ class ProxyService : Service() {
         const val ACTION_START = "com.hotspothacker.ACTION_START"
         const val ACTION_STOP = "com.hotspothacker.ACTION_STOP"
         const val ACTION_UPDATE = "com.hotspothacker.ACTION_UPDATE"
+        const val EXTRA_BIND_ADDRESS = "com.hotspothacker.EXTRA_BIND_ADDRESS"
+        const val EXTRA_PORT = "com.hotspothacker.EXTRA_PORT"
     }
 }

@@ -64,8 +64,14 @@ class ProxyViewModel(private val context: Context) : ViewModel() {
         try {
             val intent = Intent(context, ProxyService::class.java).apply {
                 action = ProxyService.ACTION_START
+                putExtra(ProxyService.EXTRA_BIND_ADDRESS, hotspotIp)
+                putExtra(ProxyService.EXTRA_PORT, port)
             }
-            context.startService(intent)
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
+                context.startForegroundService(intent)
+            } else {
+                context.startService(intent)
+            }
             addLog("Proxy service started on $hotspotIp:$port")
             return true
         } catch (e: Exception) {
