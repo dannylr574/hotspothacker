@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string connections
+string detecting
+string hotspot_ip
+string log_empty
+string not_connected
+string notification_text
+string notification_title
+string permission_required
+string port
+string proxy_status
+string start_proxy
+string stop_proxy
+style Theme.HotspotHacker
+xml backup_rules
+xml data_extraction_rules

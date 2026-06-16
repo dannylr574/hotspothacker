@@ -1,0 +1,409 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:2:1-46:12
+INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:2:1-46:12
+INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:2:1-46:12
+INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:2:1-46:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/danny/.gradle/caches/8.14.1/transforms/a4c3ae9dd4e2121a2df628559082aa10/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/danny/.gradle/caches/8.14.1/transforms/b3224eb32738e3875b42dbb8a8351b88/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.2] /home/danny/.gradle/caches/8.14.1/transforms/66b7b6e56d7c6da4cc23e9c604ea2bdb/transformed/activity-ktx-1.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.5.4] /home/danny/.gradle/caches/8.14.1/transforms/42a7d182e167be520d6761bea010f656/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/12e0c4bf843d668229a61b26eb0316dc/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/b557c9b3ad99ffc2dfafc4662da4bfa2/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/65cd2d62618fe986048b9bccfde4757d/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/930871cbc21530c992ab085b26ea442b/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/105c802a81f1c10dfb8060569c6d8c72/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/af972a432be395d4ec5374d5fb1e505d/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/bcd3d1f34ec0cbe8b2454759c1ff2dfd/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/a30966044c672435c666f0e30f733f73/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/ae542704cdac64bf75227e2bc507631c/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/ee1b062624baadc305b6f893ca727e79/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/459b6662faa4b29c5868d71dcde4ea5c/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/0d8a13ec898d58218e70432ea48a3a36/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/6dab9b85838887001065a36d7e7ebcd3/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3210b39bb329be961c391afaa8268155/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/9e092ba77dd0f7448ccca5d9a71d65d8/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d62fe484573bf3cc90dc1a639669adbb/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.loader:loader:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/b30c20b1019702c169aa49e5d7c69008/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/danny/.gradle/caches/8.14.1/transforms/f75917a729fdfc953cb09205165f98c5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/danny/.gradle/caches/8.14.1/transforms/75e416c4345cb640c90f18fdcf20b7d1/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/11d87a72b73ef6d1d83e5f6ea950095c/transformed/lifecycle-livedata-core-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/f092355d51de7f54af7bcb3251a90c5b/transformed/lifecycle-viewmodel-2.8.3/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/9ce718de4e253718ea469d67c7ba5dd4/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/f1d2c15280c211b7922a5992657094da/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/danny/.gradle/caches/8.14.1/transforms/745a1e9e87b68da0a31fead989cebaa7/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/danny/.gradle/caches/8.14.1/transforms/b4c0e2baa57fe3faae6481aa8eeb96bd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/5366b807bd38e70800086fc85411b449/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/ebe41973703f7559b3d8f416131473a5/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/a63c576b236fe81528cc18d29bf7e24b/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/danny/.gradle/caches/8.14.1/transforms/20994248806c2964cca6315393da7702/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/b977e78e27b621abbd829b686a9e758f/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/c8806f8beab2b6b516b9a8a772481ced/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/d17bcc6d44c77b94b8ab54fa78ff728a/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/6e0d83f60383bdd20b39ea218775e50e/transformed/lifecycle-livedata-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/7d52de4c06673ac27c68957b29343b96/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/a097eebd61445fe746e6a2d554608951/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/143767271dd4df4495ea97a4698ef932/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/a5bca8c8573a89a6fb65fa6e144f3ddd/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/c765ff0773111b4fa077e5f238c0ae25/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/625f49854aad31de94c939d016dd9c62/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/b7a428490896f4a79eaa82aabec3540c/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/88d39af6e53118611d64c221b847342c/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/998dd683547e10ff90256f3c0e1103c6/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d944be03f2c0a2a7942d1fbdbac3c2fa/transformed/ui-test-manifest-1.7.3/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.9.2] /home/danny/.gradle/caches/8.14.1/transforms/2544d85d9cff685286494c81916f99d9/transformed/activity-1.9.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.9.2] /home/danny/.gradle/caches/8.14.1/transforms/defde566b504bf4a435c475183b952ad/transformed/activity-compose-1.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/e774a9dbdc84ebfe64a8621b2eaabd95/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3feb44ff28e8034c1f0047a423f63543/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/danny/.gradle/caches/8.14.1/transforms/db9447d0c644c38ec590d9ac03537d23/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/66d2a517beb59b7947e9e8d8ca71207d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebe0c86c8aa655cae98e6c7dd0e0a01/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/82684f476e15392ee85870222f7af208/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/e469d7fc959e4c573f2166b1b63e5528/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/ffdc89d57926d12b8f62f2c3b50b146e/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/danny/.gradle/caches/8.14.1/transforms/47205dc1719f7fcb76891f6b6a3e9bed/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:8:22-73
+uses-permission#android.permission.CHANGE_WIFI_STATE
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:9:5-76
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:9:22-73
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:12:5-77
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:12:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:13:5-94
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:13:22-91
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:16:5-77
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:16:22-74
+application
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:18:5-44:19
+INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:18:5-44:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3210b39bb329be961c391afaa8268155/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3210b39bb329be961c391afaa8268155/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d944be03f2c0a2a7942d1fbdbac3c2fa/transformed/ui-test-manifest-1.7.3/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d944be03f2c0a2a7942d1fbdbac3c2fa/transformed/ui-test-manifest-1.7.3/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/66d2a517beb59b7947e9e8d8ca71207d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/66d2a517beb59b7947e9e8d8ca71207d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/e469d7fc959e4c573f2166b1b63e5528/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/e469d7fc959e4c573f2166b1b63e5528/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:25:9-35
+	android:label
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:23:9-41
+	android:fullBackupContent
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:21:9-54
+	android:roundIcon
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:24:9-54
+	tools:targetApi
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:27:9-29
+	android:icon
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:22:9-43
+	android:allowBackup
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:19:9-35
+	android:theme
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:26:9-51
+	android:dataExtractionRules
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:20:9-65
+activity#com.hotspothacker.MainActivity
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:29:9-37:20
+	android:exported
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:31:13-36
+	android:theme
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:32:13-55
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:30:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:33:13-36:29
+action#android.intent.action.MAIN
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:34:17-69
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:34:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:35:17-77
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:35:27-74
+service#com.hotspothacker.service.ProxyService
+ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:39:9-43:63
+	android:enabled
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:41:13-35
+	android:exported
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:42:13-37
+	android:foregroundServiceType
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:43:13-60
+	android:name
+		ADDED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml:40:13-49
+uses-sdk
+INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml
+INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/danny/.gradle/caches/8.14.1/transforms/a4c3ae9dd4e2121a2df628559082aa10/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/danny/.gradle/caches/8.14.1/transforms/a4c3ae9dd4e2121a2df628559082aa10/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/danny/.gradle/caches/8.14.1/transforms/b3224eb32738e3875b42dbb8a8351b88/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/danny/.gradle/caches/8.14.1/transforms/b3224eb32738e3875b42dbb8a8351b88/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] /home/danny/.gradle/caches/8.14.1/transforms/66b7b6e56d7c6da4cc23e9c604ea2bdb/transformed/activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] /home/danny/.gradle/caches/8.14.1/transforms/66b7b6e56d7c6da4cc23e9c604ea2bdb/transformed/activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] /home/danny/.gradle/caches/8.14.1/transforms/42a7d182e167be520d6761bea010f656/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/danny/.gradle/caches/8.14.1/transforms/42a7d182e167be520d6761bea010f656/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/12e0c4bf843d668229a61b26eb0316dc/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/12e0c4bf843d668229a61b26eb0316dc/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/b557c9b3ad99ffc2dfafc4662da4bfa2/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/b557c9b3ad99ffc2dfafc4662da4bfa2/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/65cd2d62618fe986048b9bccfde4757d/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/65cd2d62618fe986048b9bccfde4757d/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/930871cbc21530c992ab085b26ea442b/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/930871cbc21530c992ab085b26ea442b/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/105c802a81f1c10dfb8060569c6d8c72/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/105c802a81f1c10dfb8060569c6d8c72/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/af972a432be395d4ec5374d5fb1e505d/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/af972a432be395d4ec5374d5fb1e505d/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/bcd3d1f34ec0cbe8b2454759c1ff2dfd/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/bcd3d1f34ec0cbe8b2454759c1ff2dfd/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/a30966044c672435c666f0e30f733f73/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/a30966044c672435c666f0e30f733f73/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/ae542704cdac64bf75227e2bc507631c/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/ae542704cdac64bf75227e2bc507631c/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/ee1b062624baadc305b6f893ca727e79/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/ee1b062624baadc305b6f893ca727e79/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/459b6662faa4b29c5868d71dcde4ea5c/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/459b6662faa4b29c5868d71dcde4ea5c/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/0d8a13ec898d58218e70432ea48a3a36/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/0d8a13ec898d58218e70432ea48a3a36/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/6dab9b85838887001065a36d7e7ebcd3/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/6dab9b85838887001065a36d7e7ebcd3/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3210b39bb329be961c391afaa8268155/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3210b39bb329be961c391afaa8268155/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/9e092ba77dd0f7448ccca5d9a71d65d8/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/9e092ba77dd0f7448ccca5d9a71d65d8/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d62fe484573bf3cc90dc1a639669adbb/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d62fe484573bf3cc90dc1a639669adbb/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/b30c20b1019702c169aa49e5d7c69008/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/b30c20b1019702c169aa49e5d7c69008/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/danny/.gradle/caches/8.14.1/transforms/f75917a729fdfc953cb09205165f98c5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/danny/.gradle/caches/8.14.1/transforms/f75917a729fdfc953cb09205165f98c5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/danny/.gradle/caches/8.14.1/transforms/75e416c4345cb640c90f18fdcf20b7d1/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/danny/.gradle/caches/8.14.1/transforms/75e416c4345cb640c90f18fdcf20b7d1/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/11d87a72b73ef6d1d83e5f6ea950095c/transformed/lifecycle-livedata-core-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/11d87a72b73ef6d1d83e5f6ea950095c/transformed/lifecycle-livedata-core-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/f092355d51de7f54af7bcb3251a90c5b/transformed/lifecycle-viewmodel-2.8.3/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/f092355d51de7f54af7bcb3251a90c5b/transformed/lifecycle-viewmodel-2.8.3/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/9ce718de4e253718ea469d67c7ba5dd4/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/9ce718de4e253718ea469d67c7ba5dd4/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/f1d2c15280c211b7922a5992657094da/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/f1d2c15280c211b7922a5992657094da/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/danny/.gradle/caches/8.14.1/transforms/745a1e9e87b68da0a31fead989cebaa7/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/danny/.gradle/caches/8.14.1/transforms/745a1e9e87b68da0a31fead989cebaa7/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/danny/.gradle/caches/8.14.1/transforms/b4c0e2baa57fe3faae6481aa8eeb96bd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/danny/.gradle/caches/8.14.1/transforms/b4c0e2baa57fe3faae6481aa8eeb96bd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/5366b807bd38e70800086fc85411b449/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/5366b807bd38e70800086fc85411b449/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/ebe41973703f7559b3d8f416131473a5/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/ebe41973703f7559b3d8f416131473a5/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/a63c576b236fe81528cc18d29bf7e24b/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/a63c576b236fe81528cc18d29bf7e24b/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/danny/.gradle/caches/8.14.1/transforms/20994248806c2964cca6315393da7702/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/danny/.gradle/caches/8.14.1/transforms/20994248806c2964cca6315393da7702/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/b977e78e27b621abbd829b686a9e758f/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/b977e78e27b621abbd829b686a9e758f/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/c8806f8beab2b6b516b9a8a772481ced/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/c8806f8beab2b6b516b9a8a772481ced/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/d17bcc6d44c77b94b8ab54fa78ff728a/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/d17bcc6d44c77b94b8ab54fa78ff728a/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/6e0d83f60383bdd20b39ea218775e50e/transformed/lifecycle-livedata-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/6e0d83f60383bdd20b39ea218775e50e/transformed/lifecycle-livedata-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/7d52de4c06673ac27c68957b29343b96/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/7d52de4c06673ac27c68957b29343b96/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/a097eebd61445fe746e6a2d554608951/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/a097eebd61445fe746e6a2d554608951/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/143767271dd4df4495ea97a4698ef932/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/143767271dd4df4495ea97a4698ef932/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/a5bca8c8573a89a6fb65fa6e144f3ddd/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/a5bca8c8573a89a6fb65fa6e144f3ddd/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/c765ff0773111b4fa077e5f238c0ae25/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/c765ff0773111b4fa077e5f238c0ae25/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/625f49854aad31de94c939d016dd9c62/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/625f49854aad31de94c939d016dd9c62/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/b7a428490896f4a79eaa82aabec3540c/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/b7a428490896f4a79eaa82aabec3540c/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/88d39af6e53118611d64c221b847342c/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/88d39af6e53118611d64c221b847342c/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/998dd683547e10ff90256f3c0e1103c6/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/998dd683547e10ff90256f3c0e1103c6/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d944be03f2c0a2a7942d1fbdbac3c2fa/transformed/ui-test-manifest-1.7.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d944be03f2c0a2a7942d1fbdbac3c2fa/transformed/ui-test-manifest-1.7.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] /home/danny/.gradle/caches/8.14.1/transforms/2544d85d9cff685286494c81916f99d9/transformed/activity-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] /home/danny/.gradle/caches/8.14.1/transforms/2544d85d9cff685286494c81916f99d9/transformed/activity-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] /home/danny/.gradle/caches/8.14.1/transforms/defde566b504bf4a435c475183b952ad/transformed/activity-compose-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] /home/danny/.gradle/caches/8.14.1/transforms/defde566b504bf4a435c475183b952ad/transformed/activity-compose-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/e774a9dbdc84ebfe64a8621b2eaabd95/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/e774a9dbdc84ebfe64a8621b2eaabd95/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3feb44ff28e8034c1f0047a423f63543/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3feb44ff28e8034c1f0047a423f63543/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/danny/.gradle/caches/8.14.1/transforms/db9447d0c644c38ec590d9ac03537d23/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/danny/.gradle/caches/8.14.1/transforms/db9447d0c644c38ec590d9ac03537d23/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/66d2a517beb59b7947e9e8d8ca71207d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/66d2a517beb59b7947e9e8d8ca71207d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebe0c86c8aa655cae98e6c7dd0e0a01/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebe0c86c8aa655cae98e6c7dd0e0a01/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/82684f476e15392ee85870222f7af208/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/82684f476e15392ee85870222f7af208/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/e469d7fc959e4c573f2166b1b63e5528/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/e469d7fc959e4c573f2166b1b63e5528/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/ffdc89d57926d12b8f62f2c3b50b146e/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/danny/.gradle/caches/8.14.1/transforms/ffdc89d57926d12b8f62f2c3b50b146e/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/danny/.gradle/caches/8.14.1/transforms/47205dc1719f7fcb76891f6b6a3e9bed/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/danny/.gradle/caches/8.14.1/transforms/47205dc1719f7fcb76891f6b6a3e9bed/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/danny/Desktop/hotspothacker/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3210b39bb329be961c391afaa8268155/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3210b39bb329be961c391afaa8268155/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/3210b39bb329be961c391afaa8268155/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/e469d7fc959e4c573f2166b1b63e5528/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/danny/.gradle/caches/8.14.1/transforms/e469d7fc959e4c573f2166b1b63e5528/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/danny/.gradle/caches/8.14.1/transforms/1ebc36ef611251db54585349ce93147e/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.hotspothacker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.hotspothacker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/danny/.gradle/caches/8.14.1/transforms/abaa846252a47ff69c4f186081cc0e59/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/danny/.gradle/caches/8.14.1/transforms/5fc19bb6196fb2606737df3e4fd81413/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:30:17-78
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d944be03f2c0a2a7942d1fbdbac3c2fa/transformed/ui-test-manifest-1.7.3/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d944be03f2c0a2a7942d1fbdbac3c2fa/transformed/ui-test-manifest-1.7.3/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.3] /home/danny/.gradle/caches/8.14.1/transforms/d944be03f2c0a2a7942d1fbdbac3c2fa/transformed/ui-test-manifest-1.7.3/AndroidManifest.xml:24:13-63
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/danny/.gradle/caches/8.14.1/transforms/656d19797d44dcfb156a4c7d4a184b4d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
