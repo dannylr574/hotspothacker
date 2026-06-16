@@ -11,9 +11,9 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.io.BufferedReader
-import java.io.InputStreamReader
-import java.io.OutputStreamWriter
+import java.io.ByteArrayOutputStream
+import java.io.InputStream
+import java.io.OutputStream
 import java.net.InetAddress
 import java.net.ServerSocket
 import java.net.Socket
@@ -101,66 +101,69 @@ class CoroutineProxyServer(
     private suspend fun handleConnection(clientSocket: Socket) = coroutineScope {
         val connectionId = "conn_${connectionCounter.incrementAndGet()}"
         val clientAddress = clientSocket.inetAddress?.hostAddress ?: "unknown"
-        
+
         try {
-            // Read HTTP request
-            val reader = BufferedReader(InputStreamReader(clientSocket.getInputStream()))
-            val writer = OutputStreamWriter(clientSocket.getOutputStream())
-            
-            // Read request line
-            val requestLine = reader.readLine() ?: return@coroutineScope
+            val clientInput = clientSocket.getInputStream()
+            val clientOutput = clientSocket.getOutputStream()
+
+            // Read the request head (request line + headers) straight off the raw
+            // stream so we never over-read into a binary request body.
+            val head = readHttpHead(clientInput) ?: return@coroutineScope
+            val headLines = head.split("\r\n")
+            val requestLine = headLines.firstOrNull() ?: return@coroutineScope
             val parts = requestLine.split(" ")
-            
+
             if (parts.size < 3) return@coroutineScope
-            
+
             val method = parts[0]
             val url = parts[1]
-            val httpVersion = parts[2]
-            
-            // Parse headers
-            val headers = mutableMapOf<String, String>()
-            var line: String?
-            while (reader.readLine().also { line = it } != null && line!!.isNotEmpty()) {
-                val headerParts = line!!.split(": ", limit = 2)
+
+            // Parse headers (preserve order)
+            val headers = LinkedHashMap<String, String>()
+            for (i in 1 until headLines.size) {
+                val l = headLines[i]
+                if (l.isEmpty()) continue
+                val headerParts = l.split(": ", limit = 2)
                 if (headerParts.size == 2) {
                     headers[headerParts[0]] = headerParts[1]
                 }
             }
-            
+
             // Parse URL to get host and port
-            val (host, port, path) = parseUrl(url, headers)
-            
+            val (host, targetPort, path) = parseUrl(url, headers)
+
             if (host.isEmpty()) {
-                sendErrorResponse(writer, 400, "Bad Request")
+                sendErrorResponse(clientOutput, 400, "Bad Request")
                 return@coroutineScope
             }
-            
+
             // Create connection record
             val connection = ProxyConnection(
                 id = connectionId,
                 clientAddress = clientAddress,
                 targetHost = host,
-                targetPort = port,
+                targetPort = targetPort,
                 job = null // Will be set when handling request
             )
             activeConnections[connectionId] = connection
-            
-            // Handle request based on method
+
+            // Handle request based on method. coroutineScope suspends until the
+            // launched child completes, so the socket stays open until then.
             when (method.uppercase()) {
                 "CONNECT" -> {
                     val job = launch {
-                        handleConnect(clientSocket, host, port, reader, writer)
+                        handleConnect(clientSocket, clientOutput, host, targetPort)
                     }
                     activeConnections[connectionId] = connection.copy(job = job)
                 }
                 else -> {
                     val job = launch {
-                        handleHttpRequest(clientSocket, method, host, port, path, headers, reader, writer)
+                        handleHttpRequest(clientInput, clientOutput, method, host, targetPort, path, headers)
                     }
                     activeConnections[connectionId] = connection.copy(job = job)
                 }
             }
-            
+
         } catch (e: Exception) {
             e.printStackTrace()
         } finally {
@@ -171,6 +174,30 @@ class CoroutineProxyServer(
                 e.printStackTrace()
             }
         }
+    }
+
+    /**
+     * Read an HTTP message head (everything up to and including the blank line
+     * that terminates the headers) from a raw stream, byte by byte, so no body
+     * bytes are consumed. Returns null on EOF before any data.
+     */
+    private fun readHttpHead(input: InputStream): String? {
+        val buf = ByteArrayOutputStream()
+        var match = 0 // tracks progress through the \r\n\r\n terminator
+        while (true) {
+            val b = input.read()
+            if (b == -1) return if (buf.size() == 0) null else buf.toString("ISO-8859-1")
+            buf.write(b)
+            match = when {
+                b == '\r'.code && (match == 0 || match == 2) -> match + 1
+                b == '\n'.code && match == 1 -> 2
+                b == '\n'.code && match == 3 -> 4
+                else -> 0
+            }
+            if (match == 4) break
+            if (buf.size() > 64 * 1024) break // guard against oversized headers
+        }
+        return buf.toString("ISO-8859-1")
     }
     
     /**
@@ -201,30 +228,29 @@ class CoroutineProxyServer(
      */
     private suspend fun handleConnect(
         clientSocket: Socket,
+        clientOutput: OutputStream,
         host: String,
-        port: Int,
-        reader: BufferedReader,
-        writer: OutputStreamWriter
+        port: Int
     ) = withContext(Dispatchers.IO) {
         try {
             // Connect to target server
             val targetSocket = Socket(host, port)
-            
+
             // Send 200 Connection established response
-            writer.write("HTTP/1.1 200 Connection Established\r\n")
-            writer.write("Proxy-agent: HotspotHacker/1.0\r\n")
-            writer.write("\r\n")
-            writer.flush()
-            
-            // Tunnel data between client and target using coroutines
+            clientOutput.write(
+                ("HTTP/1.1 200 Connection Established\r\n" +
+                    "Proxy-agent: HotspotHacker/1.0\r\n\r\n").toByteArray()
+            )
+            clientOutput.flush()
+
+            // Tunnel raw bytes between client and target in both directions
             tunnelData(clientSocket, targetSocket)
-            
+
         } catch (e: Exception) {
             e.printStackTrace()
             try {
-                writer.write("HTTP/1.1 502 Bad Gateway\r\n")
-                writer.write("\r\n")
-                writer.flush()
+                clientOutput.write("HTTP/1.1 502 Bad Gateway\r\n\r\n".toByteArray())
+                clientOutput.flush()
             } catch (ex: Exception) {
                 ex.printStackTrace()
             }
@@ -235,57 +261,91 @@ class CoroutineProxyServer(
      * Handle regular HTTP request using coroutines
      */
     private suspend fun handleHttpRequest(
-        clientSocket: Socket,
+        clientInput: InputStream,
+        clientOutput: OutputStream,
         method: String,
         host: String,
         port: Int,
         path: String,
-        headers: Map<String, String>,
-        reader: BufferedReader,
-        writer: OutputStreamWriter
+        headers: Map<String, String>
     ) = withContext(Dispatchers.IO) {
         try {
             // Connect to target server
             val targetSocket = Socket(host, port)
-            val targetWriter = OutputStreamWriter(targetSocket.getOutputStream())
-            val targetReader = BufferedReader(InputStreamReader(targetSocket.getInputStream()))
-            
-            // Forward request to target, rewriting headers to look like native phone traffic
-            targetWriter.write("$method $path HTTP/1.1\r\n")
+            val targetOut = targetSocket.getOutputStream()
+            val targetIn = targetSocket.getInputStream()
+
+            // Rebuild the request head, rewriting headers to look like native phone
+            // traffic and forcing Connection: close so the response is delimited.
+            val sb = StringBuilder()
+            sb.append("$method $path HTTP/1.1\r\n")
             headers.forEach { (key, value) ->
                 when (key.lowercase()) {
                     "proxy-connection" -> { /* strip proxy header */ }
-                    "user-agent" -> targetWriter.write(
-                        "User-Agent: Mozilla/5.0 (Linux; Android 14; Pixel 8 Build/AD1A.240905.004) " +
-                        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.6668.70 Mobile Safari/537.36\r\n"
-                    )
+                    "connection" -> { /* replaced with Connection: close below */ }
+                    "keep-alive" -> { /* strip */ }
+                    "user-agent" -> sb.append("User-Agent: $ANDROID_USER_AGENT\r\n")
                     "x-forwarded-for" -> { /* strip tethering fingerprint header */ }
                     "via" -> { /* strip via header that reveals proxy */ }
-                    else -> targetWriter.write("$key: $value\r\n")
+                    else -> sb.append("$key: $value\r\n")
                 }
             }
-            targetWriter.write("\r\n")
-            targetWriter.flush()
-            
-            // Read response from target and forward to client
-            var line: String?
-            while (targetReader.readLine().also { line = it } != null) {
-                writer.write(line!! + "\r\n")
-                writer.flush()
-                if (line!!.isEmpty()) break
+            sb.append("Connection: close\r\n")
+            sb.append("\r\n")
+            targetOut.write(sb.toString().toByteArray(Charsets.ISO_8859_1))
+            targetOut.flush()
+
+            // Forward the request body (e.g. POST/PUT) if one is present
+            val contentLength = headers.entries
+                .firstOrNull { it.key.equals("Content-Length", ignoreCase = true) }
+                ?.value?.trim()?.toLongOrNull() ?: 0L
+            if (contentLength > 0) {
+                copyBytes(clientInput, targetOut, contentLength)
+                targetOut.flush()
             }
-            
+
+            // Relay the full response (status line + headers + body) back to client
+            copyStream(targetIn, clientOutput)
+            clientOutput.flush()
+
             targetSocket.close()
-            
+
         } catch (e: Exception) {
             e.printStackTrace()
             try {
-                writer.write("HTTP/1.1 502 Bad Gateway\r\n")
-                writer.write("\r\n")
-                writer.flush()
+                clientOutput.write("HTTP/1.1 502 Bad Gateway\r\n\r\n".toByteArray())
+                clientOutput.flush()
             } catch (ex: Exception) {
                 ex.printStackTrace()
             }
+        }
+    }
+
+    /**
+     * Copy exactly [count] bytes from [input] to [output].
+     */
+    private fun copyBytes(input: InputStream, output: OutputStream, count: Long) {
+        val buf = ByteArray(8192)
+        var remaining = count
+        while (remaining > 0) {
+            val toRead = minOf(buf.size.toLong(), remaining).toInt()
+            val n = input.read(buf, 0, toRead)
+            if (n < 0) break
+            output.write(buf, 0, n)
+            remaining -= n
+        }
+    }
+
+    /**
+     * Copy [input] to [output] until end of stream.
+     */
+    private fun copyStream(input: InputStream, output: OutputStream) {
+        val buf = ByteArray(8192)
+        while (true) {
+            val n = input.read(buf)
+            if (n < 0) break
+            output.write(buf, 0, n)
+            output.flush()
         }
     }
     
@@ -336,16 +396,24 @@ class CoroutineProxyServer(
     /**
      * Send error response to client
      */
-    private fun sendErrorResponse(writer: OutputStreamWriter, code: Int, message: String) {
+    private fun sendErrorResponse(output: OutputStream, code: Int, message: String) {
         try {
-            writer.write("HTTP/1.1 $code $message\r\n")
-            writer.write("Content-Type: text/plain\r\n")
-            writer.write("\r\n")
-            writer.write("$code $message\r\n")
-            writer.flush()
+            output.write(
+                ("HTTP/1.1 $code $message\r\n" +
+                    "Content-Type: text/plain\r\n\r\n" +
+                    "$code $message\r\n").toByteArray()
+            )
+            output.flush()
         } catch (e: Exception) {
             e.printStackTrace()
         }
+    }
+
+    companion object {
+        // User-Agent used to make forwarded HTTP requests look phone-originated.
+        private const val ANDROID_USER_AGENT =
+            "Mozilla/5.0 (Linux; Android 14; Pixel 8 Build/AD1A.240905.004) " +
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.6668.70 Mobile Safari/537.36"
     }
     
     /**
