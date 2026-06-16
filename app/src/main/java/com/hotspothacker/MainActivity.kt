@@ -1,12 +1,20 @@
 package com.hotspothacker
 
+import android.Manifest
+import android.app.Activity
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.VpnService
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -60,7 +68,55 @@ fun ProxyScreen(context: android.content.Context) {
     val uiState by viewModel.uiState.collectAsState()
     var showTVSetup by remember { mutableStateOf(false) }
     var selectedTVType by remember { mutableStateOf(TVType.SAMSUNG) }
-    
+
+    // VPN consent flow: VpnService.prepare() may return an Intent that must be
+    // confirmed by the user. RESULT_OK means consent was granted.
+    val vpnConsentLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.StartActivityForResult()
+    ) { result ->
+        if (result.resultCode == Activity.RESULT_OK) {
+            viewModel.onVpnPermissionGranted()
+        } else {
+            viewModel.setVpnBypassPending(false)
+        }
+    }
+
+    // Runtime notification permission (Android 13+) so the foreground proxy
+    // service notification is shown.
+    val notificationPermissionLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        viewModel.setNotificationPermissionGranted(granted)
+    }
+
+    LaunchedEffect(Unit) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            val granted = ContextCompat.checkSelfPermission(
+                context, Manifest.permission.POST_NOTIFICATIONS
+            ) == PackageManager.PERMISSION_GRANTED
+            viewModel.setNotificationPermissionGranted(granted)
+            if (!granted) {
+                notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+            }
+        } else {
+            viewModel.setNotificationPermissionGranted(true)
+        }
+    }
+
+    val onToggleVpnBypass: () -> Unit = {
+        if (uiState.vpnBypassEnabled) {
+            viewModel.stopVpnBypass()
+        } else {
+            val consentIntent = VpnService.prepare(context)
+            if (consentIntent != null) {
+                viewModel.setVpnBypassPending(true)
+                vpnConsentLauncher.launch(consentIntent)
+            } else {
+                viewModel.onVpnPermissionGranted()
+            }
+        }
+    }
+
     ProxyContent(
         isRunning = uiState.isRunning,
         hotspotIp = uiState.hotspotIp,
@@ -69,7 +125,10 @@ fun ProxyScreen(context: android.content.Context) {
         logs = uiState.logs,
         isHotspotEnabled = uiState.isHotspotEnabled,
         manualIpOverride = uiState.manualIpOverride,
+        vpnBypassEnabled = uiState.vpnBypassEnabled,
+        vpnBypassPending = uiState.vpnBypassPending,
         onToggleProxy = { viewModel.toggleProxy() },
+        onToggleVpnBypass = onToggleVpnBypass,
         onRefreshHotspot = { viewModel.refreshHotspot() },
         onShowTVSetup = { showTVSetup = true },
         onSetManualIp = { viewModel.setManualIp(it) },
@@ -97,7 +156,10 @@ fun ProxyContent(
     logs: List<String>,
     isHotspotEnabled: Boolean,
     manualIpOverride: Boolean,
+    vpnBypassEnabled: Boolean,
+    vpnBypassPending: Boolean,
     onToggleProxy: () -> Unit,
+    onToggleVpnBypass: () -> Unit,
     onRefreshHotspot: () -> Unit,
     onShowTVSetup: () -> Unit,
     onSetManualIp: (String) -> Unit,
@@ -161,6 +223,13 @@ fun ProxyContent(
             isRunning = isRunning,
             isHotspotEnabled = isHotspotEnabled,
             onToggle = onToggleProxy
+        )
+
+        // Carrier Bypass VPN
+        VpnBypassCard(
+            enabled = vpnBypassEnabled,
+            pending = vpnBypassPending,
+            onToggle = onToggleVpnBypass
         )
         
         // Refresh Hotspot Button
@@ -394,6 +463,67 @@ fun ToggleButton(
             textAlign = TextAlign.Center,
             modifier = Modifier.fillMaxWidth()
         )
+    }
+}
+
+@Composable
+fun VpnBypassCard(
+    enabled: Boolean,
+    pending: Boolean,
+    onToggle: () -> Unit
+) {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        colors = CardDefaults.cardColors(
+            containerColor = if (enabled)
+                MaterialTheme.colorScheme.primaryContainer
+            else
+                MaterialTheme.colorScheme.surfaceVariant
+        ),
+        shape = RoundedCornerShape(16.dp)
+    ) {
+        Column(modifier = Modifier.padding(20.dp)) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Security,
+                        contentDescription = "Carrier Bypass",
+                        modifier = Modifier.size(24.dp),
+                        tint = if (enabled)
+                            MaterialTheme.colorScheme.primary
+                        else
+                            MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Text(
+                        text = "Carrier Bypass (VPN)",
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                }
+                if (pending) {
+                    CircularProgressIndicator(modifier = Modifier.size(24.dp))
+                } else {
+                    Switch(
+                        checked = enabled,
+                        onCheckedChange = { onToggle() }
+                    )
+                }
+            }
+            Spacer(modifier = Modifier.height(8.dp))
+            Text(
+                text = "Normalizes packet TTL to hide tethered traffic from the carrier. " +
+                    "Requires VPN permission.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
     }
 }
 
